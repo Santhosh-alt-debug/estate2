@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Client dashboard — Stackly Estates</title>
+<meta name="description" content="Your saved properties, booked viewings, offers and profile.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="dash-head">
+<a href="index.html" class="logo" data-splash aria-label="Stackly Estates, back to home"><img class="logo-img" src="logo.webp" alt="Stackly Estates" width="469" height="140"><span class="logo-sub">Estates</span></a>
+<span class="rolepill" data-rolepill>CLIENT</span>
+<div style="margin-left:auto;display:flex;gap:8px;align-items:center">
+<button class="icon-btn" type="button" data-go="notifications" aria-label="Notifications"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 8a6 6 0 10-12 0c0 6-2 7-2 7h16s-2-1-2-7"/><path d="M13.7 20a2 2 0 01-3.4 0"/></svg></button>
+<button class="btn btn-outline" type="button" data-logout style="min-height:40px;padding:10px 20px">Log out</button>
+</div>
+</div>
+<div class="dash">
+<nav class="dash-side"><a href="dash-grid-0.html" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>Overview</a><a href="dash-saved-1.html" class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 20.5l-1.4-1.3C5.4 14.5 2 11.4 2 7.7 2 5 4.1 3 6.8 3c1.5 0 3 .7 4 1.9C11.7 3.7 13.2 3 14.7 3 17.4 3 19.5 5 19.5 7.7c0 3.7-3.4 6.8-8.6 11.5z"/></svg>Saved</a><a href="dash-cal-2.html" class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="1.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Viewings</a><a href="dash-doc-3.html" class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M14 3H7a1.5 1.5 0 00-1.5 1.5v15A1.5 1.5 0 007 21h10a1.5 1.5 0 001.5-1.5V7.5z"/><path d="M14 3v4.5h4.5"/></svg>Offers</a><a href="dash-user-4.html" class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.4-3.6 4.2-5.4 7.5-5.4S18.1 16.4 19.5 20"/></svg>Profile</a></nav>
+<main class="dash-main">
+<div class="welcome rv rv-u">
+<p class="eyebrow on-dark"><span class="num">01</span> Client account</p>
+<h2 data-greet>Welcome back.</h2>
+<p>You have two viewings booked this week and one offer awaiting the seller's response.</p>
+</div>
+
+<div class="grid g4" style="margin-bottom:36px">
+<div class="stat rv rv-u" data-delay="0"><b>7</b><span>Saved properties</span><em>2 added this week</em></div>
+<div class="stat rv rv-u" data-delay="90"><b>2</b><span>Viewings booked</span><em>Next: Saturday 10.30am</em></div>
+<div class="stat rv rv-u" data-delay="180"><b>1</b><span>Offer submitted</span><em>Awaiting response</em></div>
+<div class="stat rv rv-u" data-delay="270"><b>12</b><span>New alerts</span><em>Matching your criteria</em></div>
+</div>
+
+<section class="panel rv rv-u">
+<div class="panel-h"><p class="eyebrow"><span class="num">02</span> Saved properties</p></div>
+<div class="grid g3"><article class="card rv rv-u" data-delay="0">
+<div class="card-media">
+<span class="tag">For sale</span>
+<button class="fav" type="button" aria-pressed="false" aria-label="Save Cardamom House, Kotturpuram"><svg viewBox="0 0 24 24"><path d="M12 20.5l-1.4-1.3C5.4 14.5 2 11.4 2 7.7 2 5 4.1 3 6.8 3c1.5 0 3 .7 4 1.9C11.7 3.7 13.2 3 14.7 3 17.4 3 19.5 5 19.5 7.7c0 3.7-3.4 6.8-8.6 11.5z"/></svg></button>
+<img src="villa-terrace.webp" alt="Contemporary villa with lit terrace, outdoor dining and stone walls at dusk" loading="lazy">
+</div>
+<div class="card-body">
+<p class="card-meta">Standalone villa</p>
+<h3>Cardamom House, Kotturpuram</h3>
+<p class="price">₹6.20 Cr</p>
+<div class="specs"><span>4 BHK</span><span>4,410 sq ft</span><span>For sale</span></div>
+<p>Stone-clad villa with a cantilevered upper floor and an outdoor dining terrace that runs the length of the plot. West-facing, so the living room holds evening light.</p>
+<div class="card-foot"><a href="property-detail.html" class="link-u">View details</a></div>
+</div>
+</article><article class="card rv rv-u" data-delay="90">
+<div class="card-media">
+<span class="tag">New</span>
+<button class="fav" type="button" aria-pressed="false" aria-label="Save Ridgeline Row House, Devanahalli"><svg viewBox="0 0 24 24"><path d="M12 20.5l-1.4-1.3C5.4 14.5 2 11.4 2 7.7 2 5 4.1 3 6.8 3c1.5 0 3 .7 4 1.9C11.7 3.7 13.2 3 14.7 3 17.4 3 19.5 5 19.5 7.7c0 3.7-3.4 6.8-8.6 11.5z"/></svg></button>
+<img src="infinity-deck.webp" alt="Infinity pool deck alongside a lit row house with hill views at night" loading="lazy">
+</div>
+<div class="card-body">
+<p class="card-meta">Row house</p>
+<h3>Ridgeline Row House, Devanahalli</h3>
+<p class="price">₹5.47 Cr</p>
+<div class="specs"><span>4 BHK + study</span><span>3,780 sq ft</span><span>New</span></div>
+<p>End unit on a ten-acre campus north of Bangalore, with a shared infinity edge pool along the ridge. Twenty minutes to the airport, and the hills do the rest.</p>
+<div class="card-foot"><a href="property-detail.html" class="link-u">View details</a></div>
+</div>
+</article><article class="card rv rv-u" data-delay="180">
+<div class="card-media">
+<span class="tag">For sale</span>
+<button class="fav" type="button" aria-pressed="false" aria-label="Save Marine Curve, Egmore"><svg viewBox="0 0 24 24"><path d="M12 20.5l-1.4-1.3C5.4 14.5 2 11.4 2 7.7 2 5 4.1 3 6.8 3c1.5 0 3 .7 4 1.9C11.7 3.7 13.2 3 14.7 3 17.4 3 19.5 5 19.5 7.7c0 3.7-3.4 6.8-8.6 11.5z"/></svg></button>
+<img src="tower-curved.webp" alt="Curved white residential tower with layered balconies against cloudy sky" loading="lazy">
+</div>
+<div class="card-body">
+<p class="card-meta">Apartment</p>
+<h3>Marine Curve, Egmore</h3>
+<p class="price">₹3.35 Cr</p>
+<div class="specs"><span>3 BHK</span><span>2,180 sq ft</span><span>For sale</span></div>
+<p>Eleventh floor of a curved fifteen-storey tower. Every apartment gets a wrap-around balcony deep enough to actually sit on. Lift lobby, generator backup, two lifts per core.</p>
+<div class="card-foot"><a href="property-detail.html" class="link-u">View details</a></div>
+</div>
+</article></div>
+</section>
+
+<section class="panel rv rv-u">
+<div class="panel-h"><p class="eyebrow"><span class="num">03</span> Your viewings</p><a href="properties.html" class="link-u">Book another</a></div>
+<div class="tablewrap"><table>
+<thead><tr><th>Property</th><th>Date</th><th>Adviser</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td data-l="Property">Cardamom House, Kotturpuram</td><td data-l="Date">Sat 22 Aug, 10.30am</td><td data-l="Adviser">Kavitha Raghavan</td><td data-l="Status"><span class="pill ok">Confirmed</span></td></tr>
+<tr><td data-l="Property">Paper Lane Townhouse, Adyar</td><td data-l="Date">Sun 23 Aug, 4.00pm</td><td data-l="Adviser">Kavitha Raghavan</td><td data-l="Status"><span class="pill ok">Confirmed</span></td></tr>
+<tr><td data-l="Property">Amber House, Perungudi</td><td data-l="Date">Wed 27 Aug, 6.30pm</td><td data-l="Adviser">Rajesh Kumaran</td><td data-l="Status"><span class="pill wait">Awaiting owner</span></td></tr>
+<tr><td data-l="Property">Lime House, Sholinganallur</td><td data-l="Date">Sat 15 Aug, 11.00am</td><td data-l="Adviser">Rajesh Kumaran</td><td data-l="Status"><span class="pill no">Completed</span></td></tr>
+<tr><td data-l="Property">Marine Curve, Egmore</td><td data-l="Date">Thu 13 Aug, 5.00pm</td><td data-l="Adviser">Kavitha Raghavan</td><td data-l="Status"><span class="pill no">Cancelled</span></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="panel rv rv-u">
+<div class="panel-h"><p class="eyebrow"><span class="num">04</span> Your details</p></div>
+<form class="form" data-form="profile">
+<div class="frow">
+<div class="field"><label for="pName">Full name</label><input id="pName" type="text" data-v="name" data-label="Name" data-profilename placeholder="Your name"></div>
+<div class="field"><label for="pPhone">Mobile</label><input id="pPhone" type="text" data-v="phone" data-label="Mobile" placeholder="9840012345" inputmode="numeric"></div>
+</div>
+<div class="field"><label for="pEmail">Email address</label><input id="pEmail" type="text" data-v="email" data-label="Email" placeholder="name@example.com"></div>
+<div class="frow">
+<div class="field"><label for="pCity">Preferred city</label><select id="pCity" data-label="City"><option value="">Choose a city</option><option>Chennai</option><option>Bangalore</option></select></div>
+<div class="field"><label for="pBudget">Budget ceiling</label><select id="pBudget" data-label="Budget"><option value="">Choose a budget</option><option>Up to ₹2 Cr</option><option>₹2 Cr – ₹4 Cr</option><option>₹4 Cr – ₹6 Cr</option><option>Above ₹6 Cr</option></select></div>
+</div>
+<div class="field"><label for="pNote">Requirement notes</label>
+<p class="helper">What matters most, and what would rule a property out entirely.</p>
+<textarea id="pNote" data-v="textarea" data-label="Notes" placeholder="Need two covered parks and a west-facing living room. Would rule out anything on a main road."></textarea></div>
+<button class="btn btn-primary" type="submit" style="align-self:flex-start">Save changes</button>
+</form>
+</section>
+</main>
+</div>
+
+<footer class="site-foot">
+<div class="wrap">
+<div class="foot-grid">
+<div>
+<a href="index.html" class="logo" data-splash aria-label="Stackly Estates, back to home"><img class="logo-img" src="logo-light.webp" alt="Stackly Estates" width="469" height="140"><span class="logo-sub">Estates</span></a>
+<p style="margin-top:18px">Stackly Estates has advised buyers, sellers and landlords across Chennai and Bangalore since 2011. We take on fewer instructions than most agencies, and we know every one of them properly.</p>
+<div class="socials">
+<a href="social-facebook.html" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M14.5 8.5H17V5.6h-2.6c-2.2 0-3.6 1.5-3.6 3.7v1.9H8.4V14h2.4v6h3v-6h2.4l.5-2.8h-2.9V9.7c0-.8.3-1.2 1.7-1.2z"/></svg></a>
+<a href="social-instagram.html" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r="1"/></svg></a>
+<a href="social-linkedin.html" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M8 10.5V17M8 7.6v.1M12 17v-3.6c0-1.5 2.2-1.7 2.2 0V17"/></svg></a>
+<a href="social-youtube.html" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.3 9.6l5 2.4-5 2.4z"/></svg></a>
+<a href="social-whatsapp.html" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3.5 20.5l1.3-4.4A8 8 0 1112 20a8 8 0 01-4.1-1.1z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></a>
+</div>
+</div>
+<div>
+<h4>Quick links</h4>
+<ul class="flist">
+<li><a href="properties.html">All properties</a></li>
+<li><a href="areas.html">Area guides</a></li>
+<li><a href="agents.html">Our team</a></li>
+<li><a href="about.html">About us</a></li>
+<li><a href="contact.html">Contact us</a></li>
+</ul>
+</div>
+<div>
+<h4>Services</h4>
+<ul class="flist">
+<li><a href="buy.html">Buying</a></li>
+<li><a href="sell.html">Selling</a></li>
+<li><a href="rent.html">Lettings</a></li>
+<li><a href="sell.html">Free valuation</a></li>
+<li><a href="property-management.html">Property management</a></li>
+</ul>
+</div>
+<div>
+<h4>New listings, first</h4>
+<p style="font-size:13.5px">We email roughly twice a month — new instructions before portal launch, and nothing else.</p>
+<form class="form nl" data-form="newsletter" novalidate>
+<div class="field" style="margin-bottom:24px">
+<label for="nlEmail">Email address</label>
+<input id="nlEmail" type="text" data-v="email" data-label="Email" placeholder="name@example.com" autocomplete="email">
+</div>
+<button class="btn btn-primary btn-block" type="submit" style="margin-top:-14px">Subscribe</button>
+</form>
+</div>
+</div>
+<div class="foot-bot">
+<span>© 2026 Stackly Estates. RERA TN/29/Building/0417/2011. Nungambakkam, Chennai · Indiranagar, Bangalore.</span>
+<span class="foot-legal"><a href="privacy-policy.html">Privacy policy</a><a href="terms-and-conditions.html">Terms &amp; conditions</a><a href="contact.html">Contact us</a></span>
+</div>
+</div>
+</footer>
+<div class="splash" id="splash"><div class="in"><img class="logo-img" src="logo.webp" alt="Stackly Estates" width="469" height="140"><b>Loading Stackly Estates</b><span>Chennai · Bangalore</span><div class="bar"><i></i></div></div></div>
+<script src="script.js"></script>
+</body>
+</html>
